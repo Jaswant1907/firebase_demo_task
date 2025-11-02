@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831614203164",
+    "project_id": "flutterfirebasedemo-e2dac",
+    "storage_bucket": "flutterfirebasedemo-e2dac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831614203164:android:94ee783c9e103848b6b6d9",
+        "android_client_info": {
+          "package_name": "com.example.firebasedemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIKznA9Y3NibYECwWQsnyHSJhM_0VQhlE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
